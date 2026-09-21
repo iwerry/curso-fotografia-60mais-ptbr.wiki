@@ -163,3 +163,20 @@ A pós-produção é parte fundamental do processo fotográfico.
 **Status:** 🔜 Em breve
 
 ---
+
+## Semana 8: 📁 Portfólio
+
+Monte seu portfólio e aprenda a apresentar seu trabalho ao mundo.
+
+**Tópicos:**
+- Seleção de fotos
+- Narrativa visual
+- Apresentação digital
+- Divulgação
+
+**Status:** 🔜 Em breve
+
+---
+
+> **Créditos:** Prof. Daniel Rodrigues 📷 @danielrodrigues.photography
+```
